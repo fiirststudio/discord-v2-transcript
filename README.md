@@ -128,15 +128,6 @@ const html = renderTranscriptHTML(payload, { themeCss: lightTheme });
 
 ---
 
-## 🏗️ Publicação e Distribuição
-
-Além do **NPM**, você pode encontrar ou publicar esta lib em:
-- **JSR**: Para projetos Deno/TypeScript modernos.
-- **GitHub**: Para contribuir com o código fonte.
-- **Discord**: Em comunidades de desenvolvedores como a do `discord.js`.
-
----
-
 ## 🤝 Suporte e Contato
 
 Desenvolvido com ❤️ por desenvolvedores para desenvolvedores.
