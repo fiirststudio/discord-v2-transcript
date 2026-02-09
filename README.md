@@ -149,4 +149,4 @@ Se você encontrar algum bug, tiver uma sugestão ou precisar de ajuda para impl
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](file:///C:/Users/Pit First/Desktop/Nova pasta/discord-v2-transcript/LICENSE) para mais detalhes.
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE] para mais detalhes.
