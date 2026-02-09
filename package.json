@@ -1,0 +1,37 @@
+{
+  "name": "discord-v2-transcript",
+  "version": "1.0.0",
+  "description": "Discord Ticket Transcript renderer with Components V2 support (container/section/text/divider/media/buttons).",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "exports": {
+    ".": "./dist/index.js",
+    "./discordjs": "./dist/discordjs.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/adapters/discordjs.ts --format esm --dts --clean",
+    "dev": "npm run build -- --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["discord", "transcript", "ticket", "components v2", "discord.js"],
+  "author": "invejos0s",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/invejos0s/discord-v2-transcript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/invejos0s/discord-v2-transcript/issues"
+  },
+  "homepage": "https://github.com/invejos0s/discord-v2-transcript#readme",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  }
+}
